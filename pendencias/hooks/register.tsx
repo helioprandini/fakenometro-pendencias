@@ -5,7 +5,7 @@ import type { Pendencia, Quadro } from '../types'
 
 const PANE = 'pendencias'
 const TITULO = 'Pendências'
-const SEGUNDOS = 30
+const SEGUNDOS = 300  // 5 min (Helio, 30/11: a cada 30 s gastava o ngrok)
 // Os quadros moram no servidor (saida/pendencias.json), os mesmos da aba Pendências do cockpit (Roberta, 2026-11-01).
 const API = 'https://protozoan-enjoyer-poncho.ngrok-free.dev/cockpit/pendencias'
 const quadros = atom({ plugin: 'pendencias', key: 'quadros' } as const, [])
